@@ -1,4 +1,4 @@
-# Untitled undefined type in Subdir Schema
+# content Schema
 
 ```txt
 https://example.com/schemas/subdir/subdir#/definitions/content
@@ -6,9 +6,9 @@ https://example.com/schemas/subdir/subdir#/definitions/content
 
 
 
-| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                                   |
-| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :------------------------------------------------------------------------------------------- |
-| Can be instantiated | No         | Unknown status | No           | Forbidden         | Allowed               | none                | [subdir.schema.json*](../generated-schemas/subdir/subdir.schema.json "open original schema") |
+| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                                    |
+| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :-------------------------------------------------------------------------------------------- |
+| Can be instantiated | No         | Unknown status | No           | Forbidden         | Allowed               | none                | [subdir.schema.json\*](../generated-schemas/subdir/subdir.schema.json "open original schema") |
 
 ## content Type
 
@@ -26,13 +26,13 @@ A unique identifier given to every addressable thing.
 
 `id`
 
-*   is optional
+* is optional
 
-*   Type: `string`
+* Type: `string`
 
-*   cannot be null
+* cannot be null
 
-*   defined in: [Subdir](subdir-definitions-content-properties-id.md "https://example.com/schemas/subdir/subdir#/definitions/content/properties/id")
+* defined in: [Subdir](subdir-definitions-content-properties-id.md "https://example.com/schemas/subdir/subdir#/definitions/content/properties/id")
 
 ### id Type
 

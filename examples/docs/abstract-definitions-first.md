@@ -1,20 +1,20 @@
-# Untitled object in Complex References Schema
+# first Schema
 
 ```txt
-https://example.com/schemas/complex#/properties/refabstract
+https://example.com/schemas/abstract#/definitions/first
 ```
 
 
 
-| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                              |
-| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :-------------------------------------------------------------------------------------- |
-| Can be instantiated | No         | Unknown status | No           | Forbidden         | Allowed               | none                | [complex.schema.json*](../generated-schemas/complex.schema.json "open original schema") |
+| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                                 |
+| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------- |
+| Can be instantiated | No         | Unknown status | No           | Forbidden         | Allowed               | none                | [abstract.schema.json\*](../generated-schemas/abstract.schema.json "open original schema") |
 
-## refabstract Type
+## first Type
 
 `object` ([Details](abstract-definitions-first.md))
 
-# refabstract Properties
+# first Properties
 
 | Property          | Type      | Required | Nullable       | Defined by                                                                                                                              |
 | :---------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------- |
@@ -27,13 +27,13 @@ A unique identifier given to every addressable thing.
 
 `foo`
 
-*   is optional
+* is optional
 
-*   Type: `string`
+* Type: `string`
 
-*   cannot be null
+* cannot be null
 
-*   defined in: [Abstract](abstract-definitions-first-properties-foo.md "https://example.com/schemas/abstract#/definitions/first/properties/foo")
+* defined in: [Abstract](abstract-definitions-first-properties-foo.md "https://example.com/schemas/abstract#/definitions/first/properties/foo")
 
 ### foo Type
 
@@ -45,13 +45,13 @@ This is not foo.
 
 `nonfoo`
 
-*   is optional
+* is optional
 
-*   Type: `boolean`
+* Type: `boolean`
 
-*   cannot be null
+* cannot be null
 
-*   defined in: [Abstract](abstract-definitions-first-properties-nonfoo.md "https://example.com/schemas/abstract#/definitions/first/properties/nonfoo")
+* defined in: [Abstract](abstract-definitions-first-properties-nonfoo.md "https://example.com/schemas/abstract#/definitions/first/properties/nonfoo")
 
 ### nonfoo Type
 

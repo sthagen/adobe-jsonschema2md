@@ -1,20 +1,20 @@
-# Untitled undefined type in Extending Schema
+# myid Schema
 
 ```txt
-https://example.com/schemas/extending#/allOf/1
+https://example.com/schemas/definitions#/definitions/myid
 ```
 
 
 
-| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                                  |
-| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :------------------------------------------------------------------------------------------ |
-| Can be instantiated | No         | Unknown status | Yes          | Forbidden         | Allowed               | none                | [extending.schema.json*](../generated-schemas/extending.schema.json "open original schema") |
+| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                                       |
+| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------------- |
+| Can be instantiated | No         | Unknown status | Yes          | Forbidden         | Allowed               | none                | [definitions.schema.json\*](../generated-schemas/definitions.schema.json "open original schema") |
 
-## 1 Type
+## myid Type
 
 unknown
 
-# 1 Properties
+# myid Properties
 
 | Property           | Type     | Required | Nullable       | Defined by                                                                                                                                      |
 | :----------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -28,13 +28,13 @@ A unique identifier given to every addressable thing.
 
 `id`
 
-*   is optional
+* is optional
 
-*   Type: `string`
+* Type: `string`
 
-*   cannot be null
+* cannot be null
 
-*   defined in: [Definitions](definitions-definitions-myid-properties-id.md "https://example.com/schemas/definitions#/definitions/myid/properties/id")
+* defined in: [Definitions](definitions-definitions-myid-properties-id.md "https://example.com/schemas/definitions#/definitions/myid/properties/id")
 
 ### id Type
 
@@ -50,13 +50,13 @@ An `id` with an `@` in front of it. The `@` stands for "dot com"
 
 `@id`
 
-*   is required
+* is required
 
-*   Type: `string`
+* Type: `string`
 
-*   cannot be null
+* cannot be null
 
-*   defined in: [Definitions](definitions-definitions-myid-properties-id-1.md "https://example.com/schemas/definitions#/definitions/myid/properties/@id")
+* defined in: [Definitions](definitions-definitions-myid-properties-id-1.md "https://example.com/schemas/definitions#/definitions/myid/properties/@id")
 
 ### @id Type
 
@@ -72,13 +72,13 @@ An about ids. It is meta. If you are confused, send an email to the address spec
 
 `meta:id`
 
-*   is optional
+* is optional
 
-*   Type: `string`
+* Type: `string`
 
-*   cannot be null
+* cannot be null
 
-*   defined in: [Definitions](definitions-definitions-myid-properties-metaid.md "https://example.com/schemas/definitions#/definitions/myid/properties/meta:id")
+* defined in: [Definitions](definitions-definitions-myid-properties-metaid.md "https://example.com/schemas/definitions#/definitions/myid/properties/meta:id")
 
 ### meta:id Type
 

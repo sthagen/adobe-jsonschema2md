@@ -1,20 +1,20 @@
-# Untitled object in Extending Schema
+# third Schema
 
 ```txt
-https://example.com/schemas/extending#/allOf/2
+https://example.com/schemas/extending#/definitions/third
 ```
 
 
 
-| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                                  |
-| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :------------------------------------------------------------------------------------------ |
-| Can be instantiated | No         | Unknown status | No           | Forbidden         | Allowed               | none                | [extending.schema.json*](../generated-schemas/extending.schema.json "open original schema") |
+| Abstract            | Extensible | Status         | Identifiable | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                                   |
+| :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :------------------------------------------------------------------------------------------- |
+| Can be instantiated | No         | Unknown status | No           | Forbidden         | Allowed               | none                | [extending.schema.json\*](../generated-schemas/extending.schema.json "open original schema") |
 
-## 2 Type
+## third Type
 
 `object` ([Details](extending-definitions-third.md))
 
-# 2 Properties
+# third Properties
 
 | Property    | Type     | Required | Nullable       | Defined by                                                                                                                             |
 | :---------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
@@ -26,13 +26,13 @@ This property has a unique name to demonstrate it's uniqueness.
 
 `baz`
 
-*   is optional
+* is optional
 
-*   Type: `string` ([BAAAZ!](extending-definitions-third-properties-baaaz.md))
+* Type: `string` ([BAAAZ!](extending-definitions-third-properties-baaaz.md))
 
-*   cannot be null
+* cannot be null
 
-*   defined in: [Extending](extending-definitions-third-properties-baaaz.md "https://example.com/schemas/extending#/definitions/third/properties/baz")
+* defined in: [Extending](extending-definitions-third-properties-baaaz.md "https://example.com/schemas/extending#/definitions/third/properties/baz")
 
 ### baz Type
 

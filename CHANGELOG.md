@@ -1,3 +1,229 @@
+# [9.0.0](https://github.com/adobe/jsonschema2md/compare/v8.14.0...v9.0.0) (2026-12-06)
+
+
+* feat(schema)!: read schemas without a published draft as 2020-12 ([b4e5a8c](https://github.com/adobe/jsonschema2md/commit/b4e5a8c343b0479532cbb0943d13d6e180aeb45b))
+
+
+### BREAKING CHANGES
+
+* schemas without `$schema` (or with an unknown one) are read as JSON Schema 2020-12 instead of draft-07. Keywords next to `$ref` are no longer replaced by the referenced schema, and an `$id` next to `$ref` defines a schema resource. Declare `"$schema": "http://json-schema.org/draft-07/schema#"` to keep the previous behavior.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+# [8.14.0](https://github.com/adobe/jsonschema2md/compare/v8.13.0...v8.14.0) (2026-12-06)
+
+
+### Features
+
+* **cli:** make the custom properties reference configurable ([66a886c](https://github.com/adobe/jsonschema2md/commit/66a886c5fbb5809bb6aac724043d83a083c6211a)), closes [#114](https://github.com/adobe/jsonschema2md/issues/114)
+
+# [8.13.0](https://github.com/adobe/jsonschema2md/compare/v8.12.0...v8.13.0) (2026-12-06)
+
+
+### Bug Fixes
+
+* **markdown:** show schema IDs, JSON Pointers and untitled schemas correctly ([3eb749c](https://github.com/adobe/jsonschema2md/commit/3eb749caa7b19fe594d806646795ad63dba7f1f6))
+* **schema:** append $ref to allOf so anchors in allOf still resolve ([f384e60](https://github.com/adobe/jsonschema2md/commit/f384e60384c8b636aaaf0ff93a4d5abea9c18e9a))
+* **writer:** keep subdirectories when writing schemas with -x ([d046298](https://github.com/adobe/jsonschema2md/commit/d0462985a21371d3b6a0f05f3214bd014c74de8b)), closes [#822](https://github.com/adobe/jsonschema2md/issues/822)
+
+
+### Features
+
+* **schema:** document keywords with subschemas next to $ref like allOf ([0573fe6](https://github.com/adobe/jsonschema2md/commit/0573fe606ccb6be36525e41dff286ef0f335afcd)), closes [#824](https://github.com/adobe/jsonschema2md/issues/824) [#825](https://github.com/adobe/jsonschema2md/issues/825)
+
+# [8.12.0](https://github.com/adobe/jsonschema2md/compare/v8.11.0...v8.12.0) (2026-12-06)
+
+
+### Bug Fixes
+
+* **markdown:** render boolean schemas in tuples inline ([6abc00a](https://github.com/adobe/jsonschema2md/commit/6abc00ad64ca260da91f93f9936f8ae05d9e6768)), closes [#827](https://github.com/adobe/jsonschema2md/issues/827) [#828](https://github.com/adobe/jsonschema2md/issues/828)
+
+
+### Features
+
+* **markdown:** document JSON Schema 2020-12 keywords ([b611215](https://github.com/adobe/jsonschema2md/commit/b6112154993e687be64763cb274915266355aca2))
+
+# [8.11.0](https://github.com/adobe/jsonschema2md/compare/v8.10.0...v8.11.0) (2026-12-06)
+
+
+### Bug Fixes
+
+* **schema:** let referenced subschemas win over $ref siblings for now ([b07b026](https://github.com/adobe/jsonschema2md/commit/b07b0260c4a1e7e8524107d80c6778c7d48e7a9a)), closes [#824](https://github.com/adobe/jsonschema2md/issues/824) [#825](https://github.com/adobe/jsonschema2md/issues/825)
+
+
+### Features
+
+* **schema:** resolve references like JSON Schema 2020-12 ([3a2009b](https://github.com/adobe/jsonschema2md/commit/3a2009b1d758e884f88ae4c00355021369f67ac0))
+
+# [8.10.0](https://github.com/adobe/jsonschema2md/compare/v8.9.0...v8.10.0) (2026-12-05)
+
+
+### Features
+
+* **cli:** add --layout nested to organise pages into folders ([b338cdd](https://github.com/adobe/jsonschema2md/commit/b338cddb064527159d91d19de54ac35aed10cd88)), closes [#668](https://github.com/adobe/jsonschema2md/issues/668)
+
+# [8.9.0](https://github.com/adobe/jsonschema2md/compare/v8.8.0...v8.9.0) (2026-12-05)
+
+
+### Features
+
+* **readme:** add --readme option to choose the README location ([d728e58](https://github.com/adobe/jsonschema2md/commit/d728e586eff27d08dbaff57e932f925a4a29979a)), closes [#592](https://github.com/adobe/jsonschema2md/issues/592)
+
+# [8.8.0](https://github.com/adobe/jsonschema2md/compare/v8.7.0...v8.8.0) (2026-12-05)
+
+
+### Features
+
+* **markdown:** add --heading-level to start headings at a lower level ([5a61b3b](https://github.com/adobe/jsonschema2md/commit/5a61b3b2399aa0edff0cfc527a6dcf715d6c9244)), closes [#118](https://github.com/adobe/jsonschema2md/issues/118)
+
+# [8.7.0](https://github.com/adobe/jsonschema2md/compare/v8.6.0...v8.7.0) (2026-12-05)
+
+
+### Features
+
+* **cli:** document a single schema file in a single Markdown file ([fd3f740](https://github.com/adobe/jsonschema2md/commit/fd3f74065cd66bda3684be584537990871ea8166)), closes [#276](https://github.com/adobe/jsonschema2md/issues/276)
+
+# [8.6.0](https://github.com/adobe/jsonschema2md/compare/v8.5.0...v8.6.0) (2026-12-05)
+
+
+### Features
+
+* **cli:** add --exclude option to skip schema files ([f5bdd93](https://github.com/adobe/jsonschema2md/commit/f5bdd931373937f2732a52f52b78b7d630950fcf)), closes [#310](https://github.com/adobe/jsonschema2md/issues/310)
+* **cli:** ignore a leading ./ in --exclude patterns ([284c5ab](https://github.com/adobe/jsonschema2md/commit/284c5aba68ea31068fabc593c6eae238885f885c)), closes [#310](https://github.com/adobe/jsonschema2md/issues/310)
+
+# [8.5.0](https://github.com/adobe/jsonschema2md/compare/v8.4.0...v8.5.0) (2026-12-05)
+
+
+### Bug Fixes
+
+* **schemaProxy:** link local $refs to the referenced page in any order ([aaedfc5](https://github.com/adobe/jsonschema2md/commit/aaedfc508a23669664b971535ce58d2d3c6a2975))
+
+
+### Features
+
+* **cli:** read YAML schemas and allow several schema extensions ([298d3ba](https://github.com/adobe/jsonschema2md/commit/298d3baad59f9792c63eb345cd2df682c95ac872)), closes [#443](https://github.com/adobe/jsonschema2md/issues/443)
+* **readme:** skip the README title, other schemas and version note ([6a31114](https://github.com/adobe/jsonschema2md/commit/6a311147137a350adf95185eb1e429e733173242)), closes [#296](https://github.com/adobe/jsonschema2md/issues/296)
+
+# [8.4.0](https://github.com/adobe/jsonschema2md/compare/v8.3.2...v8.4.0) (2026-12-05)
+
+
+### Features
+
+* **markdown:** use property name as title when title is missing ([f8f6c0f](https://github.com/adobe/jsonschema2md/commit/f8f6c0f201fa5666f1d3ef7eff5d6645f9e51bfd)), closes [#371](https://github.com/adobe/jsonschema2md/issues/371)
+
+## [8.3.2](https://github.com/adobe/jsonschema2md/compare/v8.3.1...v8.3.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* **markdown:** do not crash when skipping arrayfact ([c65617c](https://github.com/adobe/jsonschema2md/commit/c65617c89180bb1f973b3b11ae93404943c6f0db)), closes [#375](https://github.com/adobe/jsonschema2md/issues/375)
+
+## [8.3.1](https://github.com/adobe/jsonschema2md/compare/v8.3.0...v8.3.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **traverse:** treat keyword-named properties as property names ([00aa0d7](https://github.com/adobe/jsonschema2md/commit/00aa0d74667716d8f4361d3428f05dc2278518e3)), closes [#253](https://github.com/adobe/jsonschema2md/issues/253)
+
+# [8.3.0](https://github.com/adobe/jsonschema2md/compare/v8.2.1...v8.3.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* **schemaProxy:** resolve $refs in referenced subschemas against their own schema ([73daad0](https://github.com/adobe/jsonschema2md/commit/73daad08a7dc6d6ab21c66c1289ed8e358fe0b61)), closes [#179](https://github.com/adobe/jsonschema2md/issues/179)
+* **traverse:** do not emit pages for keyword containers and instance data ([819b452](https://github.com/adobe/jsonschema2md/commit/819b4523f487d69eaf8d474676c0057cb004d2b2)), closes [#223](https://github.com/adobe/jsonschema2md/issues/223)
+
+
+### Features
+
+* **markdown:** link if/then/else subschemas from the parent page ([65df61e](https://github.com/adobe/jsonschema2md/commit/65df61e49dba8b7fde3b53384de59c2e677bf605)), closes [#222](https://github.com/adobe/jsonschema2md/issues/222)
+
+## [8.2.1](https://github.com/adobe/jsonschema2md/compare/v8.2.0...v8.2.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **markdown:** link referenced schemas in allOf/anyOf/oneOf lists ([e2428e9](https://github.com/adobe/jsonschema2md/commit/e2428e98182c014f59c46e3626df40c9a4b38b52)), closes [#376](https://github.com/adobe/jsonschema2md/issues/376)
+* **schemaProxy:** do not fail on $refs to boolean schemas ([8046668](https://github.com/adobe/jsonschema2md/commit/80466680ad5c5206f7140e8d4baeac1f52e7ace4)), closes [#221](https://github.com/adobe/jsonschema2md/issues/221)
+* **schemaProxy:** don't register $ref sites as the schema for the copied $id ([db4d9ef](https://github.com/adobe/jsonschema2md/commit/db4d9ef82b792cc429c82aee8fd251f5d0611e6a)), closes [#251](https://github.com/adobe/jsonschema2md/issues/251)
+* **schemaProxy:** resolve local references in schemas without $id ([808b3f5](https://github.com/adobe/jsonschema2md/commit/808b3f5ca6cd24e15f34ed612d61ac76c9c9036c)), closes [#392](https://github.com/adobe/jsonschema2md/issues/392)
+* **schemaProxy:** stop at cyclic $refs instead of overflowing the stack ([77fa2c5](https://github.com/adobe/jsonschema2md/commit/77fa2c5c3395ab22840708092b40b5aebc24626d)), closes [#221](https://github.com/adobe/jsonschema2md/issues/221)
+* **schemaProxy:** warn about $refs to non-existent paths in known schemas ([664aed2](https://github.com/adobe/jsonschema2md/commit/664aed218e7b75986cdb9e942b8fd1d4fe7b0818)), closes [#652](https://github.com/adobe/jsonschema2md/issues/652)
+
+# [8.2.0](https://github.com/adobe/jsonschema2md/compare/v8.1.4...v8.2.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* **cli:** clean up --link-titles option ([76919eb](https://github.com/adobe/jsonschema2md/commit/76919eb08c0e91c1bc98f9676afcf698606c0945))
+* **cli:** don't treat --link-titles as a --link-* attribute link ([dd01da4](https://github.com/adobe/jsonschema2md/commit/dd01da48b4f6a1cb8a82c5b9052469d4b8381cd8))
+* **types:** don't make emitted types/symbols.d.ts a tsc input ([b39bd0e](https://github.com/adobe/jsonschema2md/commit/b39bd0eaa9e5412acafef8250bda9c34bea04e6f))
+* **types:** keep require() and deep paths working with the exports map ([5ecfdda](https://github.com/adobe/jsonschema2md/commit/5ecfdda8f07d0ff2a4847ddf3ec04efdc7c07a25))
+* **types:** keep type-only deep imports from types/* working ([7e97df8](https://github.com/adobe/jsonschema2md/commit/7e97df81afde07be2d19ba9fba091ed98222d6a0))
+
+
+### Features
+
+* added flag (--no-titles-in-links) to skip generating titles in links ([e899a7c](https://github.com/adobe/jsonschema2md/commit/e899a7c9453f5fdb45ae7d3bfb7a1450e93cae82))
+* **types:** support Node16 TypeScript resolution ([3037e76](https://github.com/adobe/jsonschema2md/commit/3037e767468e02a07bad08d05142ba01aa49315e))
+
+## [8.1.4](https://github.com/adobe/jsonschema2md/compare/v8.1.3...v8.1.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* 🐛 correct handle yaml example-format for default values ([93a389c](https://github.com/adobe/jsonschema2md/commit/93a389cc16f98e5e7149c72c3788968159a74bfe)), closes [#246](https://github.com/adobe/jsonschema2md/issues/246)
+* **markdownBuilder:** render falsy YAML defaults, keep block-scalar newlines ([9dd17bf](https://github.com/adobe/jsonschema2md/commit/9dd17bf4f79c34ea937b67e1ad82a1da29f71053))
+* support schema content with pathy `fileName` ([7018c70](https://github.com/adobe/jsonschema2md/commit/7018c701479009889cdf0d954b9702b3f1ae0f14))
+
+## [8.1.3](https://github.com/adobe/jsonschema2md/compare/v8.1.2...v8.1.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update external majors and Node.js 26 ([23b645c](https://github.com/adobe/jsonschema2md/commit/23b645c10145399404deaf05f37904c7803edbcb))
+
+## [8.1.2](https://github.com/adobe/jsonschema2md/compare/v8.1.1...v8.1.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* preserve generated page slugs when resolving references again ([846c388](https://github.com/adobe/jsonschema2md/commit/846c388d4afc5e1d470c2dd81a28ed5370eac331)), closes [#680](https://github.com/adobe/jsonschema2md/issues/680)
+
+## [8.1.1](https://github.com/adobe/jsonschema2md/compare/v8.1.0...v8.1.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **markdownBuilder:** keep trailing newlines of YAML block scalars ([202e5de](https://github.com/adobe/jsonschema2md/commit/202e5dec5acdf717fff9a7eb68d5a54080f4232d)), closes [#789](https://github.com/adobe/jsonschema2md/issues/789)
+* **markdownBuilder:** remove trailing blank line from YAML examples ([e18db78](https://github.com/adobe/jsonschema2md/commit/e18db7841563abcd4063646b480173d28bb666ae)), closes [#247](https://github.com/adobe/jsonschema2md/issues/247)
+
+# [8.1.0](https://github.com/adobe/jsonschema2md/compare/v8.0.11...v8.1.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* address review comments on single-file mode PR ([35619fd](https://github.com/adobe/jsonschema2md/commit/35619fdf3e391dfcf1d4517c6e7b9f4e8e2edb08))
+* **build:** make type emission work with TypeScript 6 ([12814e0](https://github.com/adobe/jsonschema2md/commit/12814e046fbab49fc459023ccd4956f09e3db4dd)), closes [#724](https://github.com/adobe/jsonschema2md/issues/724)
+* **deps:** update dependency fs-extra to v11.4.1 ([#767](https://github.com/adobe/jsonschema2md/issues/767)) ([1285548](https://github.com/adobe/jsonschema2md/commit/12855483536a44ead9316e5ba679eea153b1489c))
+* **deps:** update dependency js-yaml to v4.3.1 [security] ([#750](https://github.com/adobe/jsonschema2md/issues/750)) ([2d40673](https://github.com/adobe/jsonschema2md/commit/2d4067381236b0800450b611d6eda558eca0101a))
+* **deps:** update dependency js-yaml to v4.3.2 [security] ([#757](https://github.com/adobe/jsonschema2md/issues/757)) ([01d2949](https://github.com/adobe/jsonschema2md/commit/01d29491da3be8f088a4925a4beb4d8c039d0bff))
+* **deps:** update dependency readdirp to v5.1.1 ([#753](https://github.com/adobe/jsonschema2md/issues/753)) ([491756c](https://github.com/adobe/jsonschema2md/commit/491756cae28e11500ab6f8e65f8b937be7d5be93))
+* **deps:** update dependency yargs to v18.2.0 ([#766](https://github.com/adobe/jsonschema2md/issues/766)) ([e135ae7](https://github.com/adobe/jsonschema2md/commit/e135ae700ae99fdfea864bcda4f2e4db1127deac))
+* **deps:** update external fixes ([#733](https://github.com/adobe/jsonschema2md/issues/733)) ([552a2ab](https://github.com/adobe/jsonschema2md/commit/552a2abdda437fc237b1a4cd24bd03ef03dc992c))
+* **deps:** update external fixes ([#738](https://github.com/adobe/jsonschema2md/issues/738)) ([ed3b516](https://github.com/adobe/jsonschema2md/commit/ed3b516a9eac82eb0392d46ef2b91a31c2985802))
+* **deps:** update external fixes ([#744](https://github.com/adobe/jsonschema2md/issues/744)) ([ffc23dd](https://github.com/adobe/jsonschema2md/commit/ffc23ddb2b5d0c36f335127ba5ff3c70557e3774))
+* **deps:** update external fixes ([#748](https://github.com/adobe/jsonschema2md/issues/748)) ([2264686](https://github.com/adobe/jsonschema2md/commit/2264686fed4d6a2533c0d714f3f60709bbb56dba))
+* improve single-file mode code quality and test coverage ([0536b69](https://github.com/adobe/jsonschema2md/commit/0536b691a8942b8620243559aeb0b4946c28b921))
+* **markdownBuilder:** include falsy custom attributes ([d9b2057](https://github.com/adobe/jsonschema2md/commit/d9b2057124b4d3d1307971d0a4d42a58950e77d3)), closes [#777](https://github.com/adobe/jsonschema2md/issues/777)
+* **schemaProxy:** handle properties named $id ([7312a27](https://github.com/adobe/jsonschema2md/commit/7312a2737f9f056d99994bb7d122191c8e3137f0)), closes [#212](https://github.com/adobe/jsonschema2md/issues/212)
+* **schemaproxy:** reuse canonical slugs for referenced schema IDs ([9a34ade](https://github.com/adobe/jsonschema2md/commit/9a34adeaca51c66a5500d8aee8d1d407a3386de8)), closes [#254](https://github.com/adobe/jsonschema2md/issues/254)
+
+
+### Features
+
+* **adding a new generate option:** add single file mode ([501b49c](https://github.com/adobe/jsonschema2md/commit/501b49c7df971c15501827c6c7e8f2f7afded1c5)), closes [#531](https://github.com/adobe/jsonschema2md/issues/531) [#296](https://github.com/adobe/jsonschema2md/issues/296)
+
 ## [8.0.11](https://github.com/adobe/jsonschema2md/compare/v8.0.10...v8.0.11) (2026-03-23)
 
 
